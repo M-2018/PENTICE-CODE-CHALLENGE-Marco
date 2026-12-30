@@ -1,5 +1,21 @@
 [
   {
+    "ContainingType": "Pentice.Backend.Controllers.AuthController",
+    "Method": "Token",
+    "RelativePath": "auth/token",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "req",
+        "Type": "Pentice.Backend.Controllers.AuthController\u002BTokenRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
     "ContainingType": "Pentice.Backend.Controllers.BookingsController",
     "Method": "CreateBooking",
     "RelativePath": "bookings",
@@ -10,6 +26,22 @@
       {
         "Name": "req",
         "Type": "Pentice.Backend.Domain.BookingRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Pentice.Backend.Controllers.BookingsController",
+    "Method": "GetStatus",
+    "RelativePath": "bookings/{reservationId}/status",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "reservationId",
+        "Type": "System.String",
         "IsRequired": true
       }
     ],
@@ -55,6 +87,26 @@
         "IsRequired": true
       }
     ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Pentice.Backend.Controllers.HealthController",
+    "Method": "Health",
+    "RelativePath": "health",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Pentice.Backend.Controllers.MetricsController",
+    "Method": "Get",
+    "RelativePath": "metrics",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
     "ReturnTypes": []
   },
   {

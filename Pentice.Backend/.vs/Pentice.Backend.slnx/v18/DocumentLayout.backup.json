@@ -3,28 +3,16 @@
   "WorkspaceRootPath": "C:\\Alucard\\Practicas\\PENTICE CODE CHALLENGE\\Pentice.Backend\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{A4B3253F-C32E-D666-DDBA-F92CD665C3CD}|Pentice.Backend\\Pentice.Backend.csproj|c:\\alucard\\practicas\\pentice code challenge\\pentice.backend\\pentice.backend\\pentice.backend.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
-      "RelativeMoniker": "D:0:0:{A4B3253F-C32E-D666-DDBA-F92CD665C3CD}|Pentice.Backend\\Pentice.Backend.csproj|solutionrelative:pentice.backend\\pentice.backend.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+      "AbsoluteMoniker": "D:0:0:{A4B3253F-C32E-D666-DDBA-F92CD665C3CD}|Pentice.Backend\\Pentice.Backend.csproj|c:\\alucard\\practicas\\pentice code challenge\\pentice.backend\\pentice.backend\\controllers\\gueststubcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A4B3253F-C32E-D666-DDBA-F92CD665C3CD}|Pentice.Backend\\Pentice.Backend.csproj|solutionrelative:pentice.backend\\controllers\\gueststubcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A4B3253F-C32E-D666-DDBA-F92CD665C3CD}|Pentice.Backend\\Pentice.Backend.csproj|c:\\alucard\\practicas\\pentice code challenge\\pentice.backend\\pentice.backend\\controllers\\bookingscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A4B3253F-C32E-D666-DDBA-F92CD665C3CD}|Pentice.Backend\\Pentice.Backend.csproj|solutionrelative:pentice.backend\\controllers\\bookingscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{A4B3253F-C32E-D666-DDBA-F92CD665C3CD}|Pentice.Backend\\Pentice.Backend.csproj|c:\\alucard\\practicas\\pentice code challenge\\pentice.backend\\pentice.backend\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{A4B3253F-C32E-D666-DDBA-F92CD665C3CD}|Pentice.Backend\\Pentice.Backend.csproj|solutionrelative:pentice.backend\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{888C339C-DBB5-47ED-9093-1D873F9926DA}|Pentice.Backend.Tests\\Pentice.Backend.Tests.csproj|c:\\alucard\\practicas\\pentice code challenge\\pentice.backend\\pentice.backend.tests\\unit\\retrypolicytests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{888C339C-DBB5-47ED-9093-1D873F9926DA}|Pentice.Backend.Tests\\Pentice.Backend.Tests.csproj|solutionrelative:pentice.backend.tests\\unit\\retrypolicytests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{888C339C-DBB5-47ED-9093-1D873F9926DA}|Pentice.Backend.Tests\\Pentice.Backend.Tests.csproj|c:\\alucard\\practicas\\pentice code challenge\\pentice.backend\\pentice.backend.tests\\integration\\bookingflowtests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{888C339C-DBB5-47ED-9093-1D873F9926DA}|Pentice.Backend.Tests\\Pentice.Backend.Tests.csproj|solutionrelative:pentice.backend.tests\\integration\\bookingflowtests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{888C339C-DBB5-47ED-9093-1D873F9926DA}|Pentice.Backend.Tests\\Pentice.Backend.Tests.csproj|c:\\alucard\\practicas\\pentice code challenge\\pentice.backend\\pentice.backend.tests\\unit\\filebookingstoretests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{888C339C-DBB5-47ED-9093-1D873F9926DA}|Pentice.Backend.Tests\\Pentice.Backend.Tests.csproj|solutionrelative:pentice.backend.tests\\unit\\filebookingstoretests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{888C339C-DBB5-47ED-9093-1D873F9926DA}|Pentice.Backend.Tests\\Pentice.Backend.Tests.csproj|c:\\alucard\\practicas\\pentice code challenge\\pentice.backend\\pentice.backend.tests\\unit\\codegeneratortests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{888C339C-DBB5-47ED-9093-1D873F9926DA}|Pentice.Backend.Tests\\Pentice.Backend.Tests.csproj|solutionrelative:pentice.backend.tests\\unit\\codegeneratortests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -34,79 +22,34 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 5,
+          "SelectedChildIndex": 2,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 2,
               "Title": "Program.cs",
               "DocumentMoniker": "C:\\Alucard\\Practicas\\PENTICE CODE CHALLENGE\\Pentice.Backend\\Pentice.Backend\\Program.cs",
               "RelativeDocumentMoniker": "Pentice.Backend\\Program.cs",
               "ToolTip": "C:\\Alucard\\Practicas\\PENTICE CODE CHALLENGE\\Pentice.Backend\\Pentice.Backend\\Program.cs",
               "RelativeToolTip": "Pentice.Backend\\Program.cs",
-              "ViewState": "AgIAAA8AAAAAAAAAAAAAACQAAAAgAAAAAAAAAA==",
+              "ViewState": "AgIAAEMAAAAAAAAAAAAkwGEAAAAgAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-30T02:35:21.353Z",
+              "WhenOpened": "2026-12-30T15:15:43.416Z",
               "IsPinned": true,
               "EditorCaption": "",
               "OwnerCaption": "%2"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 5,
-              "Title": "CodeGeneratorTests.cs",
-              "DocumentMoniker": "C:\\Alucard\\Practicas\\PENTICE CODE CHALLENGE\\Pentice.Backend\\Pentice.Backend.Tests\\Unit\\CodeGeneratorTests.cs",
-              "RelativeDocumentMoniker": "Pentice.Backend.Tests\\Unit\\CodeGeneratorTests.cs",
-              "ToolTip": "C:\\Alucard\\Practicas\\PENTICE CODE CHALLENGE\\Pentice.Backend\\Pentice.Backend.Tests\\Unit\\CodeGeneratorTests.cs",
-              "RelativeToolTip": "Pentice.Backend.Tests\\Unit\\CodeGeneratorTests.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAABAAAAAAAAAA==",
+              "DocumentIndex": 1,
+              "Title": "BookingsController.cs",
+              "DocumentMoniker": "C:\\Alucard\\Practicas\\PENTICE CODE CHALLENGE\\Pentice.Backend\\Pentice.Backend\\Controllers\\BookingsController.cs",
+              "RelativeDocumentMoniker": "Pentice.Backend\\Controllers\\BookingsController.cs",
+              "ToolTip": "C:\\Alucard\\Practicas\\PENTICE CODE CHALLENGE\\Pentice.Backend\\Pentice.Backend\\Controllers\\BookingsController.cs",
+              "RelativeToolTip": "Pentice.Backend\\Controllers\\BookingsController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEkAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-30T14:37:07.342Z",
-              "IsPinned": true,
-              "EditorCaption": "",
-              "OwnerCaption": "%2"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "RetryPolicyTests.cs",
-              "DocumentMoniker": "C:\\Alucard\\Practicas\\PENTICE CODE CHALLENGE\\Pentice.Backend\\Pentice.Backend.Tests\\Unit\\RetryPolicyTests.cs",
-              "RelativeDocumentMoniker": "Pentice.Backend.Tests\\Unit\\RetryPolicyTests.cs",
-              "ToolTip": "C:\\Alucard\\Practicas\\PENTICE CODE CHALLENGE\\Pentice.Backend\\Pentice.Backend.Tests\\Unit\\RetryPolicyTests.cs",
-              "RelativeToolTip": "Pentice.Backend.Tests\\Unit\\RetryPolicyTests.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAoAAAAyAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-30T14:37:37.026Z",
-              "IsPinned": true,
-              "EditorCaption": "",
-              "OwnerCaption": "%2"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 4,
-              "Title": "FileBookingStoreTests.cs",
-              "DocumentMoniker": "C:\\Alucard\\Practicas\\PENTICE CODE CHALLENGE\\Pentice.Backend\\Pentice.Backend.Tests\\Unit\\FileBookingStoreTests.cs",
-              "RelativeDocumentMoniker": "Pentice.Backend.Tests\\Unit\\FileBookingStoreTests.cs",
-              "ToolTip": "C:\\Alucard\\Practicas\\PENTICE CODE CHALLENGE\\Pentice.Backend\\Pentice.Backend.Tests\\Unit\\FileBookingStoreTests.cs",
-              "RelativeToolTip": "Pentice.Backend.Tests\\Unit\\FileBookingStoreTests.cs",
-              "ViewState": "AgIAAB4AAAAAAAAAAADwvzsAAAABAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-30T14:38:10.026Z",
-              "IsPinned": true,
-              "EditorCaption": "",
-              "OwnerCaption": "%2"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 3,
-              "Title": "BookingFlowTests.cs",
-              "DocumentMoniker": "C:\\Alucard\\Practicas\\PENTICE CODE CHALLENGE\\Pentice.Backend\\Pentice.Backend.Tests\\Integration\\BookingFlowTests.cs",
-              "RelativeDocumentMoniker": "Pentice.Backend.Tests\\Integration\\BookingFlowTests.cs",
-              "ToolTip": "C:\\Alucard\\Practicas\\PENTICE CODE CHALLENGE\\Pentice.Backend\\Pentice.Backend.Tests\\Integration\\BookingFlowTests.cs",
-              "RelativeToolTip": "Pentice.Backend.Tests\\Integration\\BookingFlowTests.cs",
-              "ViewState": "AgIAAAkAAAAAAAAAAAAgwBQAAAA3AAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-30T14:38:40.017Z",
+              "WhenOpened": "2026-12-30T15:13:53.119Z",
               "IsPinned": true,
               "EditorCaption": "",
               "OwnerCaption": "%2"
@@ -114,21 +57,16 @@
             {
               "$type": "Document",
               "DocumentIndex": 0,
-              "Title": "Pentice.Backend",
-              "DocumentMoniker": "C:\\Alucard\\Practicas\\PENTICE CODE CHALLENGE\\Pentice.Backend\\Pentice.Backend\\Pentice.Backend.csproj",
-              "RelativeDocumentMoniker": "Pentice.Backend\\Pentice.Backend.csproj",
-              "ToolTip": "C:\\Alucard\\Practicas\\PENTICE CODE CHALLENGE\\Pentice.Backend\\Pentice.Backend\\Pentice.Backend.csproj",
-              "RelativeToolTip": "Pentice.Backend\\Pentice.Backend.csproj",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAA5AAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
-              "WhenOpened": "2026-12-30T14:49:40.293Z",
-              "IsPinned": true,
+              "Title": "GuestStubController.cs",
+              "DocumentMoniker": "C:\\Alucard\\Practicas\\PENTICE CODE CHALLENGE\\Pentice.Backend\\Pentice.Backend\\Controllers\\GuestStubController.cs",
+              "RelativeDocumentMoniker": "Pentice.Backend\\Controllers\\GuestStubController.cs",
+              "ToolTip": "C:\\Alucard\\Practicas\\PENTICE CODE CHALLENGE\\Pentice.Backend\\Pentice.Backend\\Controllers\\GuestStubController.cs",
+              "RelativeToolTip": "Pentice.Backend\\Controllers\\GuestStubController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-30T15:17:46.263Z",
               "EditorCaption": "",
-              "OwnerCaption": "Pentice.Backend"
-            },
-            {
-              "$type": "Bookmark",
-              "Name": "ST:0:0:{e1b7d1f8-9b3c-49b1-8f4f-bfc63a88835d}"
+              "OwnerCaption": "%2"
             }
           ]
         }

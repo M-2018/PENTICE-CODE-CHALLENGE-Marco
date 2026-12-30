@@ -310,10 +310,18 @@ C:\Alucard\Practicas\PENTICE CODE CHALLENGE\Pentice.Backend\Pentice.Backend\bin\
 C:\Alucard\Practicas\PENTICE CODE CHALLENGE\Pentice.Backend\Pentice.Backend\bin\Debug\net8.0\refs\System.Xml.XPath.dll
 C:\Alucard\Practicas\PENTICE CODE CHALLENGE\Pentice.Backend\Pentice.Backend\bin\Debug\net8.0\refs\System.Xml.XPath.XDocument.dll
 C:\Alucard\Practicas\PENTICE CODE CHALLENGE\Pentice.Backend\Pentice.Backend\bin\Debug\net8.0\refs\WindowsBase.dll
+C:\Alucard\Practicas\PENTICE CODE CHALLENGE\Pentice.Backend\Pentice.Backend\bin\Debug\net8.0\Microsoft.AspNetCore.Authentication.JwtBearer.dll
+C:\Alucard\Practicas\PENTICE CODE CHALLENGE\Pentice.Backend\Pentice.Backend\bin\Debug\net8.0\Microsoft.IdentityModel.Abstractions.dll
+C:\Alucard\Practicas\PENTICE CODE CHALLENGE\Pentice.Backend\Pentice.Backend\bin\Debug\net8.0\Microsoft.IdentityModel.JsonWebTokens.dll
+C:\Alucard\Practicas\PENTICE CODE CHALLENGE\Pentice.Backend\Pentice.Backend\bin\Debug\net8.0\Microsoft.IdentityModel.Logging.dll
+C:\Alucard\Practicas\PENTICE CODE CHALLENGE\Pentice.Backend\Pentice.Backend\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.dll
+C:\Alucard\Practicas\PENTICE CODE CHALLENGE\Pentice.Backend\Pentice.Backend\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+C:\Alucard\Practicas\PENTICE CODE CHALLENGE\Pentice.Backend\Pentice.Backend\bin\Debug\net8.0\Microsoft.IdentityModel.Tokens.dll
 C:\Alucard\Practicas\PENTICE CODE CHALLENGE\Pentice.Backend\Pentice.Backend\bin\Debug\net8.0\Microsoft.OpenApi.dll
 C:\Alucard\Practicas\PENTICE CODE CHALLENGE\Pentice.Backend\Pentice.Backend\bin\Debug\net8.0\Swashbuckle.AspNetCore.Swagger.dll
 C:\Alucard\Practicas\PENTICE CODE CHALLENGE\Pentice.Backend\Pentice.Backend\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerGen.dll
 C:\Alucard\Practicas\PENTICE CODE CHALLENGE\Pentice.Backend\Pentice.Backend\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+C:\Alucard\Practicas\PENTICE CODE CHALLENGE\Pentice.Backend\Pentice.Backend\bin\Debug\net8.0\System.IdentityModel.Tokens.Jwt.dll
 C:\Alucard\Practicas\PENTICE CODE CHALLENGE\Pentice.Backend\Pentice.Backend\obj\Debug\net8.0\Pentice.Backend.csproj.AssemblyReference.cache
 C:\Alucard\Practicas\PENTICE CODE CHALLENGE\Pentice.Backend\Pentice.Backend\obj\Debug\net8.0\HotReload\Microsoft.NET.Sdk.BlazorWeb.HotReload.lib.module.js
 C:\Alucard\Practicas\PENTICE CODE CHALLENGE\Pentice.Backend\Pentice.Backend\obj\Debug\net8.0\HotReload\Microsoft.NET.Sdk.BlazorWeb.HotReload.BrowserTools.js
@@ -327,6 +335,7 @@ C:\Alucard\Practicas\PENTICE CODE CHALLENGE\Pentice.Backend\Pentice.Backend\obj\
 C:\Alucard\Practicas\PENTICE CODE CHALLENGE\Pentice.Backend\Pentice.Backend\obj\Debug\net8.0\Pentice.Backend.csproj.CoreCompileInputs.cache
 C:\Alucard\Practicas\PENTICE CODE CHALLENGE\Pentice.Backend\Pentice.Backend\obj\Debug\net8.0\Pentice.Backend.MvcApplicationPartsAssemblyInfo.cs
 C:\Alucard\Practicas\PENTICE CODE CHALLENGE\Pentice.Backend\Pentice.Backend\obj\Debug\net8.0\Pentice.Backend.MvcApplicationPartsAssemblyInfo.cache
+C:\Alucard\Practicas\PENTICE CODE CHALLENGE\Pentice.Backend\Pentice.Backend\obj\Debug\net8.0\Pentice.Backend.sourcelink.json
 C:\Alucard\Practicas\PENTICE CODE CHALLENGE\Pentice.Backend\Pentice.Backend\obj\Debug\net8.0\rjimswa.dswa.cache.json
 C:\Alucard\Practicas\PENTICE CODE CHALLENGE\Pentice.Backend\Pentice.Backend\obj\Debug\net8.0\rjsmrazor.dswa.cache.json
 C:\Alucard\Practicas\PENTICE CODE CHALLENGE\Pentice.Backend\Pentice.Backend\obj\Debug\net8.0\rjsmcshtml.dswa.cache.json

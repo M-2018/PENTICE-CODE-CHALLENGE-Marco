@@ -25,5 +25,23 @@
     "Status": 1,
     "Attempts": 10,
     "LastAttemptAt": "2026-12-30T02:53:05.5003829+00:00"
+  },
+  {
+    "ReservationId": "R-flow-1",
+    "Guest": "ana@example.com",
+    "Code": "a9uso",
+    "DeliveryId": "a8a71fb3-0f64-4c71-86c4-b85cae5177f5",
+    "Status": 1,
+    "Attempts": 1,
+    "LastAttemptAt": "2026-12-30T15:11:20.2358894+00:00"
+  },
+  {
+    "ReservationId": "R-flow-1",
+    "Guest": "ana@example.com",
+    "Code": "dcdtm",
+    "DeliveryId": "e5af1ac5-a999-4fa6-9cbc-20ba897ea596",
+    "Status": 1,
+    "Attempts": 1,
+    "LastAttemptAt": "2026-12-30T15:11:21.4912246+00:00"
   }
 ]

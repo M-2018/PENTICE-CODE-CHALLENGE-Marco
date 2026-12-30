@@ -1,9 +1,12 @@
-﻿using Microsoft.AspNetCore.Mvc;
+﻿using Microsoft.AspNetCore.Authorization;
+using Microsoft.AspNetCore.Mvc;
+using Microsoft.AspNetCore.RateLimiting;
 using Pentice.Backend.Domain;
 
 namespace Pentice.Backend.Controllers;
 
 [ApiController]
+[Authorize]
 [Route("")]
 public class BookingsController : ControllerBase
 {
@@ -17,6 +20,7 @@ public class BookingsController : ControllerBase
     }
 
     [HttpPost("bookings")]
+    [EnableRateLimiting("bookings")]
     public async Task<IActionResult> CreateBooking([FromBody] BookingRequest req)
     {
         if (string.IsNullOrWhiteSpace(req.ReservationId) || string.IsNullOrWhiteSpace(req.Guest))
@@ -49,6 +53,22 @@ public class BookingsController : ControllerBase
             reservationId = booking.ReservationId,
             guest = booking.Guest,
             code = booking.Code
+        });
+    }
+
+    [HttpGet("bookings/{reservationId}/status")]
+    public async Task<IActionResult> GetStatus(string reservationId)
+    {
+        var booking = await _store.GetByReservationIdAsync(reservationId);
+        if (booking is null)
+            return NotFound(new { error = "reservation_not_found" });
+
+        return Ok(new
+        {
+            reservationId = booking.ReservationId,
+            status = booking.Status.ToString().ToLowerInvariant(),
+            attempts = booking.Attempts,
+            lastAttemptAt = booking.LastAttemptAt
         });
     }
 }

@@ -322,10 +322,17 @@ C:\Alucard\Practicas\PENTICE CODE CHALLENGE\Pentice.Backend\Pentice.Backend.Test
 C:\Alucard\Practicas\PENTICE CODE CHALLENGE\Pentice.Backend\Pentice.Backend.Tests\bin\Debug\net8.0\refs\WindowsBase.dll
 C:\Alucard\Practicas\PENTICE CODE CHALLENGE\Pentice.Backend\Pentice.Backend.Tests\bin\Debug\net8.0\Castle.Core.dll
 C:\Alucard\Practicas\PENTICE CODE CHALLENGE\Pentice.Backend\Pentice.Backend.Tests\bin\Debug\net8.0\FluentAssertions.dll
+C:\Alucard\Practicas\PENTICE CODE CHALLENGE\Pentice.Backend\Pentice.Backend.Tests\bin\Debug\net8.0\Microsoft.AspNetCore.Authentication.JwtBearer.dll
 C:\Alucard\Practicas\PENTICE CODE CHALLENGE\Pentice.Backend\Pentice.Backend.Tests\bin\Debug\net8.0\Microsoft.AspNetCore.Mvc.Testing.dll
 C:\Alucard\Practicas\PENTICE CODE CHALLENGE\Pentice.Backend\Pentice.Backend.Tests\bin\Debug\net8.0\Microsoft.AspNetCore.TestHost.dll
 C:\Alucard\Practicas\PENTICE CODE CHALLENGE\Pentice.Backend\Pentice.Backend.Tests\bin\Debug\net8.0\Microsoft.VisualStudio.CodeCoverage.Shim.dll
 C:\Alucard\Practicas\PENTICE CODE CHALLENGE\Pentice.Backend\Pentice.Backend.Tests\bin\Debug\net8.0\Microsoft.Extensions.DependencyModel.dll
+C:\Alucard\Practicas\PENTICE CODE CHALLENGE\Pentice.Backend\Pentice.Backend.Tests\bin\Debug\net8.0\Microsoft.IdentityModel.Abstractions.dll
+C:\Alucard\Practicas\PENTICE CODE CHALLENGE\Pentice.Backend\Pentice.Backend.Tests\bin\Debug\net8.0\Microsoft.IdentityModel.JsonWebTokens.dll
+C:\Alucard\Practicas\PENTICE CODE CHALLENGE\Pentice.Backend\Pentice.Backend.Tests\bin\Debug\net8.0\Microsoft.IdentityModel.Logging.dll
+C:\Alucard\Practicas\PENTICE CODE CHALLENGE\Pentice.Backend\Pentice.Backend.Tests\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.dll
+C:\Alucard\Practicas\PENTICE CODE CHALLENGE\Pentice.Backend\Pentice.Backend.Tests\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+C:\Alucard\Practicas\PENTICE CODE CHALLENGE\Pentice.Backend\Pentice.Backend.Tests\bin\Debug\net8.0\Microsoft.IdentityModel.Tokens.dll
 C:\Alucard\Practicas\PENTICE CODE CHALLENGE\Pentice.Backend\Pentice.Backend.Tests\bin\Debug\net8.0\Microsoft.OpenApi.dll
 C:\Alucard\Practicas\PENTICE CODE CHALLENGE\Pentice.Backend\Pentice.Backend.Tests\bin\Debug\net8.0\Microsoft.TestPlatform.CoreUtilities.dll
 C:\Alucard\Practicas\PENTICE CODE CHALLENGE\Pentice.Backend\Pentice.Backend.Tests\bin\Debug\net8.0\Microsoft.TestPlatform.PlatformAbstractions.dll
@@ -341,6 +348,7 @@ C:\Alucard\Practicas\PENTICE CODE CHALLENGE\Pentice.Backend\Pentice.Backend.Test
 C:\Alucard\Practicas\PENTICE CODE CHALLENGE\Pentice.Backend\Pentice.Backend.Tests\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerGen.dll
 C:\Alucard\Practicas\PENTICE CODE CHALLENGE\Pentice.Backend\Pentice.Backend.Tests\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerUI.dll
 C:\Alucard\Practicas\PENTICE CODE CHALLENGE\Pentice.Backend\Pentice.Backend.Tests\bin\Debug\net8.0\System.Configuration.ConfigurationManager.dll
+C:\Alucard\Practicas\PENTICE CODE CHALLENGE\Pentice.Backend\Pentice.Backend.Tests\bin\Debug\net8.0\System.IdentityModel.Tokens.Jwt.dll
 C:\Alucard\Practicas\PENTICE CODE CHALLENGE\Pentice.Backend\Pentice.Backend.Tests\bin\Debug\net8.0\System.Security.Cryptography.ProtectedData.dll
 C:\Alucard\Practicas\PENTICE CODE CHALLENGE\Pentice.Backend\Pentice.Backend.Tests\bin\Debug\net8.0\xunit.abstractions.dll
 C:\Alucard\Practicas\PENTICE CODE CHALLENGE\Pentice.Backend\Pentice.Backend.Tests\bin\Debug\net8.0\xunit.assert.dll
@@ -420,6 +428,7 @@ C:\Alucard\Practicas\PENTICE CODE CHALLENGE\Pentice.Backend\Pentice.Backend.Test
 C:\Alucard\Practicas\PENTICE CODE CHALLENGE\Pentice.Backend\Pentice.Backend.Tests\obj\Debug\net8.0\Pentice.Backend.Tests.AssemblyInfoInputs.cache
 C:\Alucard\Practicas\PENTICE CODE CHALLENGE\Pentice.Backend\Pentice.Backend.Tests\obj\Debug\net8.0\Pentice.Backend.Tests.AssemblyInfo.cs
 C:\Alucard\Practicas\PENTICE CODE CHALLENGE\Pentice.Backend\Pentice.Backend.Tests\obj\Debug\net8.0\Pentice.Backend.Tests.csproj.CoreCompileInputs.cache
+C:\Alucard\Practicas\PENTICE CODE CHALLENGE\Pentice.Backend\Pentice.Backend.Tests\obj\Debug\net8.0\Pentice.Backend.Tests.sourcelink.json
 C:\Alucard\Practicas\PENTICE CODE CHALLENGE\Pentice.Backend\Pentice.Backend.Tests\obj\Debug\net8.0\Pentice..E11D3400.Up2Date
 C:\Alucard\Practicas\PENTICE CODE CHALLENGE\Pentice.Backend\Pentice.Backend.Tests\obj\Debug\net8.0\Pentice.Backend.Tests.dll
 C:\Alucard\Practicas\PENTICE CODE CHALLENGE\Pentice.Backend\Pentice.Backend.Tests\obj\Debug\net8.0\refint\Pentice.Backend.Tests.dll

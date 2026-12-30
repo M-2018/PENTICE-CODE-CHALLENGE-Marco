@@ -35,8 +35,8 @@ Obtain a token for the demo client before calling protected endpoints:
       -d '{"clientId":"demo","clientSecret":"demo"}'
     # → 200 {"token":"eyJhbGci..."}
 
-POST /bookings, GET /{code} and GET /bookings/{reservationId}/status require Authorization: Bearer <token>.
-The guest stub (/guest/*), /health and /metrics are intentionally not JWT-protected.
+`POST /bookings`, `GET /{code}` and `GET /bookings/{reservationId}/status` require `Authorization: Bearer <token>`.
+The guest stub (`/guest/*`), `/health` and `/metrics` are intentionally not JWT-protected.
 
 ### 3. Frontend (Angular minimal UI)
 
@@ -130,7 +130,7 @@ Every gap in the brief was resolved explicitly.
 - JWT auth: POST /auth/token issues an HS256 JWT for a demo client. POST /bookings, GET /{code} and GET /bookings/{id}/status require Bearer token. Guest stub, health and metrics are open by design.
 - Delivery status endpoint: GET /bookings/{reservationId}/status returns status, attempts, lastAttemptAt.
 - Rate limiting: fixed-window (10 req/min per IP) applied to POST /bookings.
-- Observability: /health, structured logs via ILogger<T>, in-memory counters at /metrics.
+- Observability: /health, structured logs via `ILogger<T>`, in-memory counters at /metrics.
 - Input validation: basic required-field checks only (reservationId, guest).
 - Concurrency: SemaphoreSlim around store reads/writes.
 - Single process: one backend instance assumed.
@@ -143,7 +143,7 @@ Every gap in the brief was resolved explicitly.
 Built beyond the core brief:
 
 - Unit tests (xUnit + Moq + FluentAssertions): code generator, retry policy, async store concurrency, guest idempotency.
-- Integration tests (WebApplicationFactory<Program>): full delivery flow, concurrent POSTs, restart recovery, no code leak, 404 path, 401 path.
+- Integration tests (`WebApplicationFactory<Program>`): full delivery flow, concurrent POSTs, restart recovery, no code leak, 404 path, 401 path.
 - JWT authentication with demo token endpoint, protecting booking endpoints.
 - Rate limiting on POST /bookings.
 - Delivery status endpoint GET /bookings/{reservationId}/status.

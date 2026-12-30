@@ -1,0 +1,29 @@
+[
+  {
+    "ReservationId": "R123",
+    "Guest": "ana@example.com",
+    "Code": "yvk7a",
+    "DeliveryId": "26249df2-0d46-480d-a8fd-f1494d53629b",
+    "Status": 1,
+    "Attempts": 8,
+    "LastAttemptAt": "2026-12-30T02:47:13.0486897+00:00"
+  },
+  {
+    "ReservationId": "R123",
+    "Guest": "ana@example.com",
+    "Code": "cgwfy",
+    "DeliveryId": "9ffa69d5-54bd-4f3d-b925-4436171a93dc",
+    "Status": 1,
+    "Attempts": 1,
+    "LastAttemptAt": "2026-12-30T02:47:14.4619813+00:00"
+  },
+  {
+    "ReservationId": "R123",
+    "Guest": "ana@example.com",
+    "Code": "zz4ed",
+    "DeliveryId": "e5232866-6103-4c59-ba9a-f747307ded18",
+    "Status": 1,
+    "Attempts": 10,
+    "LastAttemptAt": "2026-12-30T02:53:05.5003829+00:00"
+  }
+]

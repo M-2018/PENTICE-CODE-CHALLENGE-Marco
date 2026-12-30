@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="Pentice.Backend.Tests/Pentice.Backend.Tests.csproj" Id="888c339c-dbb5-47ed-9093-1d873f9926da" />
+  <Project Path="Pentice.Backend/Pentice.Backend.csproj" />
+</Solution>

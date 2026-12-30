@@ -1,0 +1,76 @@
+[
+  {
+    "ContainingType": "Pentice.Backend.Controllers.BookingsController",
+    "Method": "CreateBooking",
+    "RelativePath": "bookings",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "req",
+        "Type": "Pentice.Backend.Domain.BookingRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Pentice.Backend.Controllers.GuestStubController",
+    "Method": "Receive",
+    "RelativePath": "guest/inbox",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "payload",
+        "Type": "Pentice.Backend.Domain.DeliveryPayload",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Pentice.Backend.Controllers.GuestStubController",
+    "Method": "GetInbox",
+    "RelativePath": "guest/inbox",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Pentice.Backend.Controllers.GuestStubController",
+    "Method": "SetMode",
+    "RelativePath": "guest/mode",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "req",
+        "Type": "Pentice.Backend.Domain.GuestModeRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Pentice.Backend.Controllers.BookingsController",
+    "Method": "GetByCode",
+    "RelativePath": "{code}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "code",
+        "Type": "System.String",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  }
+]

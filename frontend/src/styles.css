@@ -1,0 +1,102 @@
+/* Tema oscuro global */
+html, body {
+  margin: 0;
+  padding: 0;
+  background-color: #121212;
+  color: #e0e0e0;
+  font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+}
+
+/* Contenedor principal */
+.container {
+  max-width: 820px;
+  margin: 32px auto;
+  padding: 24px;
+  background-color: #1e1e1e;
+  border-radius: 12px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.5);
+  border: 1px solid #2c2c2c;
+}
+
+h1 {
+  color: #ffffff;
+  margin-top: 0;
+  border-bottom: 1px solid #333;
+  padding-bottom: 12px;
+}
+
+h2 {
+  color: #90caf9; /* azul suave */
+  margin-top: 24px;
+  font-size: 1.2rem;
+}
+
+hr {
+  border: 0;
+  border-top: 1px solid #333;
+  margin: 20px 0;
+}
+
+label {
+  color: #cccccc;
+  margin-right: 8px;
+  font-size: 0.95rem;
+}
+
+input {
+  background-color: #2a2a2a;
+  color: #ffffff;
+  border: 1px solid #444;
+  border-radius: 6px;
+  padding: 6px 10px;
+  margin-right: 12px;
+  outline: none;
+  font-size: 0.95rem;
+}
+
+input:focus {
+  border-color: #90caf9;
+  box-shadow: 0 0 0 2px rgba(144, 202, 249, 0.2);
+}
+
+button {
+  background-color: #1976d2;
+  color: #ffffff;
+  border: none;
+  border-radius: 6px;
+  padding: 7px 16px;
+  cursor: pointer;
+  font-size: 0.95rem;
+  font-weight: 500;
+  transition: background-color 0.2s ease;
+}
+
+button:hover {
+  background-color: #1565c0;
+}
+
+pre {
+  background-color: #141414;
+  color: #b2ff59; /* verde lima suave para el JSON */
+  padding: 12px;
+  border-radius: 8px;
+  border: 1px solid #333;
+  overflow-x: auto;
+  font-size: 0.85rem;
+  margin-top: 12px;
+}
+
+.token-preview {
+  color: #ffb74d; /* naranja suave para el token */
+  font-family: monospace;
+  word-break: break-all;
+}
+
+.error {
+  color: #ef5350;
+  background-color: rgba(239, 83, 80, 0.1);
+  border: 1px solid #ef5350;
+  padding: 10px;
+  border-radius: 6px;
+  margin-bottom: 12px;
+}

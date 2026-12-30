@@ -259,5 +259,158 @@
     "Status": 1,
     "Attempts": 1,
     "LastAttemptAt": "2026-12-30T15:33:33.7603367+00:00"
+  },
+  {
+    "ReservationId": "R-ui-1",
+    "Guest": "ana@example.com",
+    "Code": "5wdtf",
+    "DeliveryId": "020f3636-6f03-4cdb-aea6-c83961668f2f",
+    "Status": 1,
+    "Attempts": 1,
+    "LastAttemptAt": "2026-12-30T15:54:58.1205458+00:00"
+  },
+  {
+    "ReservationId": "R-ui-1",
+    "Guest": "ana@example.com",
+    "Code": "e0ete",
+    "DeliveryId": "73799dfb-4612-4dd7-89a3-177802b6ec21",
+    "Status": 1,
+    "Attempts": 1,
+    "LastAttemptAt": "2026-12-30T15:55:00.4711155+00:00"
+  },
+  {
+    "ReservationId": "R-ui-1",
+    "Guest": "ana@example.com",
+    "Code": "s80tj",
+    "DeliveryId": "9183fdbe-e49b-451a-8f07-59cfb9453613",
+    "Status": 1,
+    "Attempts": 1,
+    "LastAttemptAt": "2026-12-30T16:05:52.719801+00:00"
+  },
+  {
+    "ReservationId": "R-ui-1",
+    "Guest": "ana@example.com",
+    "Code": "km4nn",
+    "DeliveryId": "5067a7fb-50d7-470b-8b38-923ba77e12bb",
+    "Status": 1,
+    "Attempts": 1,
+    "LastAttemptAt": "2026-12-30T16:20:35.0108833+00:00"
+  },
+  {
+    "ReservationId": "R-ui-1",
+    "Guest": "ana@example.com",
+    "Code": "uz8w5",
+    "DeliveryId": "6404381b-4012-46a2-8d7a-2cc3ec409cb0",
+    "Status": 1,
+    "Attempts": 1,
+    "LastAttemptAt": "2026-12-30T16:20:41.3990843+00:00"
+  },
+  {
+    "ReservationId": "R-ui-1",
+    "Guest": "ana@example.com",
+    "Code": "nu65v",
+    "DeliveryId": "5b59e1d6-8a85-49a0-8669-1782db1ba37d",
+    "Status": 1,
+    "Attempts": 1,
+    "LastAttemptAt": "2026-12-30T16:23:02.3758063+00:00"
+  },
+  {
+    "ReservationId": "R-ui-1",
+    "Guest": "ana@example.com",
+    "Code": "k9o6i",
+    "DeliveryId": "48768e62-f2a7-4dbe-97d3-c5c99a8b1ec2",
+    "Status": 1,
+    "Attempts": 1,
+    "LastAttemptAt": "2026-12-30T16:27:14.2283006+00:00"
+  },
+  {
+    "ReservationId": "R-ui-1",
+    "Guest": "ana@example.com",
+    "Code": "g1ne3",
+    "DeliveryId": "26edbf7c-3e3d-474c-8596-5d12248779fd",
+    "Status": 1,
+    "Attempts": 1,
+    "LastAttemptAt": "2026-12-30T16:32:49.5815297+00:00"
+  },
+  {
+    "ReservationId": "R-ui-1",
+    "Guest": "ana@example.com",
+    "Code": "kdqom",
+    "DeliveryId": "748f3171-19ca-4168-ba82-91454322e958",
+    "Status": 1,
+    "Attempts": 1,
+    "LastAttemptAt": "2026-12-30T16:36:11.2446066+00:00"
+  },
+  {
+    "ReservationId": "R-ui-1",
+    "Guest": "ana@example.com",
+    "Code": "cbzf5",
+    "DeliveryId": "806598c7-541d-4794-a9ee-4fb76dd5205a",
+    "Status": 1,
+    "Attempts": 1,
+    "LastAttemptAt": "2026-12-30T16:38:21.7155879+00:00"
+  },
+  {
+    "ReservationId": "R-ui-1",
+    "Guest": "ana@example.com",
+    "Code": "z6fhf",
+    "DeliveryId": "96c73aa1-cf9b-47df-ad24-d71889892650",
+    "Status": 1,
+    "Attempts": 1,
+    "LastAttemptAt": "2026-12-30T16:38:37.1622734+00:00"
+  },
+  {
+    "ReservationId": "R-ui-1",
+    "Guest": "ana@example.com",
+    "Code": "uukba",
+    "DeliveryId": "544576a8-bab9-44d1-ac05-bedbcac5bbd2",
+    "Status": 1,
+    "Attempts": 1,
+    "LastAttemptAt": "2026-12-30T16:40:09.0417795+00:00"
+  },
+  {
+    "ReservationId": "R-ui-1",
+    "Guest": "ana@example.com",
+    "Code": "k2g3k",
+    "DeliveryId": "f64a0749-50cb-4558-a9b5-4afc24e22199",
+    "Status": 1,
+    "Attempts": 1,
+    "LastAttemptAt": "2026-12-30T16:44:32.4251956+00:00"
+  },
+  {
+    "ReservationId": "R-ui-1",
+    "Guest": "ana@example.com",
+    "Code": "209q9",
+    "DeliveryId": "ff3708df-49df-4237-b86d-b821d74ea0af",
+    "Status": 1,
+    "Attempts": 1,
+    "LastAttemptAt": "2026-12-30T16:44:49.7797586+00:00"
+  },
+  {
+    "ReservationId": "R-ui-1",
+    "Guest": "ana@example.com",
+    "Code": "t9z47",
+    "DeliveryId": "e8d997a2-35f8-4991-ad66-e2c98f4d1c67",
+    "Status": 1,
+    "Attempts": 1,
+    "LastAttemptAt": "2026-12-30T16:44:52.8372194+00:00"
+  },
+  {
+    "ReservationId": "R-ui-11",
+    "Guest": "ana1@example.com",
+    "Code": "1w5zh",
+    "DeliveryId": "a831666e-320e-499d-bbd0-89b58a4a4689",
+    "Status": 1,
+    "Attempts": 1,
+    "LastAttemptAt": "2026-12-30T16:45:01.9972113+00:00"
+  },
+  {
+    "ReservationId": "R-ui-11",
+    "Guest": "ana1@example.com",
+    "Code": "6z0qg",
+    "DeliveryId": "735ae58b-9001-476e-909b-996439619b77",
+    "Status": 1,
+    "Attempts": 1,
+    "LastAttemptAt": "2026-12-30T16:45:02.0193857+00:00"
   }
 ]

@@ -1,0 +1,80 @@
+<div class="container">
+  <h1>Pentice — Booking UI</h1>
+  <p style="color: #aaaaaa; margin-top: -8px; font-size: 0.95rem;">
+    Marco Gonzalez Blanco
+  </p>
+
+  @if (error) {
+    <div class="error">
+      <strong>Error:</strong> {{ error }}
+    </div>
+  }
+
+  <h2>1. Auth (JWT)</h2>
+  <div>
+    <label>Client ID: <input [(ngModel)]="clientId" /></label>
+    <label>Client Secret: <input [(ngModel)]="clientSecret" /></label>
+    <button (click)="getToken()">Get Token</button>
+  </div>
+  @if (token) {
+    <div class="token-preview">
+      <p><strong>Token:</strong> {{ token.substring(0, 40) }}...</p>
+    </div>
+  }
+
+  <hr />
+
+  <h2>2. Create Booking</h2>
+  <div>
+    <label>Reservation ID: <input [(ngModel)]="reservationId" /></label>
+    <label>Guest: <input [(ngModel)]="guest" /></label>
+    <button (click)="createBooking()">POST /bookings</button>
+  </div>
+  @if (bookingResponse) {
+    <pre>{{ bookingResponse | json }}</pre>
+  }
+
+  <hr />
+
+  <h2>3. Check Delivery Status</h2>
+  <div>
+    <label>Reservation ID: <input [(ngModel)]="statusReservationId" /></label>
+    <button (click)="checkStatus()">GET status</button>
+  </div>
+  @if (statusResponse) {
+    <pre>{{ statusResponse | json }}</pre>
+  }
+
+  <hr />
+
+  <h2>4. Guest Inbox (out-of-band delivery)</h2>
+  <div>
+    <button (click)="getInbox()">GET /guest/inbox</button>
+  </div>
+  @if (inboxResponse) {
+    <pre>{{ inboxResponse | json }}</pre>
+  }
+  @if (inboxResponse?.received?.length) {
+    <div>
+      <p><strong>Received codes (click to use in Lookup by Code):</strong></p>
+      <div style="display: flex; flex-direction: row; flex-wrap: wrap; gap: 12px; align-items: center;">
+        @for (item of inboxResponse.received; track item.deliveryId) {
+          <button (click)="useCode(item.confirmationCode)" style="width: auto; margin: 0;">
+            {{ item.confirmationCode }} ({{ item.reservationId }})
+          </button>
+        }
+      </div>
+    </div>
+  }
+
+  <hr />
+
+  <h2>5. Lookup by Code</h2>
+  <div>
+    <label>Code: <input [(ngModel)]="lookupCode" /></label>
+    <button (click)="lookupByCode()">GET code</button>
+  </div>
+  @if (lookupResponse) {
+    <pre>{{ lookupResponse | json }}</pre>
+  }
+</div>
